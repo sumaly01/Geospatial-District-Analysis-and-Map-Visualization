@@ -1,0 +1,10 @@
+
+# VS Code / IDE temp and lock files
+.!*
+*.tmp
+
+Assignment2/AddDataBaseDataToDistricts/bin/DataBaseConnection.class
+Assignment2/AddDataBaseDataToDistricts/bin/Main.class
+Assignment2/AddDataBaseDataToDistricts/bin/WriteNewFile.class
+Assignment2/AddDataBaseDataToDistricts/bin/Parser.class
+Assignment2/AddDataBaseDataToDistricts/bin/WriteToGeoJson.class
